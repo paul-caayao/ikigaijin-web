@@ -24,3 +24,57 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+:root {
+  --ink: #0b0b0d;
+  --bone: #efece4;
+  --c-vermillion: #ff4d2e;
+}
+
+/* page wrapper */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  padding: 24px;
+}
+
+/* ============ SPORTY HERO ============ */
+.sporty-hero {
+  background: var(--ink);
+  color: var(--bone);
+  border: 1px solid var(--ink);
+  padding: 90px 60px 36px;
+  position: relative;
+  overflow: hidden;
+  margin-top: 36px;
+  width: min(1100px, 100%);
+}
+
+
+.sporty-hero .mark {
+  font-family: "Saira Condensed", sans-serif;
+  font-weight: 800;
+  font-style: italic;
+  font-size: clamp(80px, 16vw, 200px);
+  letter-spacing: -0.02em;
+  line-height: 0.88;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.sporty-hero .foot {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid rgba(239, 236, 228, 0.3);
+  margin-top: 40px;
+  padding-top: 16px;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(239, 236, 228, 0.6);
+}
