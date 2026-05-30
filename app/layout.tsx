@@ -20,7 +20,7 @@ const saira = Saira_Condensed({
 });
 
 export const metadata: Metadata = {
-  title: "IkigaiJin",
+  title: "Ikigaijin",
   description: "Cycling Club",
 };
 
